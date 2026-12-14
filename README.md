@@ -247,56 +247,56 @@ flowchart LR
 
 | # | Chapter | Folder | Status | What you learn |
 |:--|:--------|:-------|:------:|:---------------|
-| 00 | Prompt Engineering | [00_chapter_Prompt_Eng](00_chapter_Prompt_Engg/) | ✅ Done | RICE-POT prompts, anti-hallucination rules, the Selenium framework a prompt generated |
+| 00 | Prompt Engineering | [00_chapter_Prompt_Eng](00_chapter_Prompt_Eng/) | ✅ Done | RICE-POT prompts, anti-hallucination rules, the Selenium framework a prompt generated |
 | 01 | JavaScript Basics | [01_chapter_JS_Basics](01_chapter_JS_Basics/) | ✅ Done | Running a file with Node, `console.log`, arithmetic expressions |
-| 02 | Keywords and Identifiers | [02_chapter_JS_Keywrods_Identifiers](02_chapter_JS_keyword_Identifiers/) | ✅ Done | How V8 runs code, `var`/`let`/`const`, identifier rules, naming conventions, comments |
+| 02 | Keywords and Identifiers | [02_chapter_JS_Keywrods_Identifiers](02_chapter_JS_Keywrods_Identifiers/) | ✅ Done | How V8 runs code, `var`/`let`/`const`, identifier rules, naming conventions, comments |
 | 03 | Literals | [03_chapter_JS_Literals](03_chapter_JS_Literals/) | ✅ Done | `typeof`, `null` vs `undefined`, number bases, exponents, numeric separators, BigInt, `Infinity`, `NaN` |
 | 04 | Operators | [04_chapter_JS_Operators](04_chapter_JS_Operators/) | ✅ Done | Data types, assignment, arithmetic, `==` vs `===`, `&&` `\|\|` `!`, coercion traps, strings and template literals, ternary, `typeof` |
-| 05 | Increment, Decrement and Nullish | [05_chapter_JS_Incre_Decr_Op](05_chapter_JS_Incre_Decre_Op/) | ✅ Done | `++a` vs `a++`, `--a` vs `a--`, step-by-step interview questions, `??` |
-| 06 | if, else and else if | [06_chatper_if_else_statement_Condition](06_chapter_Conditonal_Statement/) | ✅ Done | `if`/`else`, nested `if`, ternary vs `if`, `else if` ladder (grade calculator) |
+| 05 | Increment, Decrement and Nullish | [05_chapter_JS_Incre_Decr_Op](05_chapter_JS_Incre_Decr_Op/) | ✅ Done | `++a` vs `a++`, `--a` vs `a--`, step-by-step interview questions, `??` |
+| 06 | if, else and else if | [06_chatper_if_else_statement_Condition](06_chatper_if_else_statement_Condition/) | ✅ Done | `if`/`else`, nested `if`, ternary vs `if`, `else if` ladder (grade calculator) |
 | 07 | switch | [07_chapter_switch](07_chapter_switch/) | ✅ Done | `case`, `break`, `default`, fall-through, grouped cases, `switch (true)`, strict matching |
 | 08 | User Input | [08_chapter_UserInput](08_chapter_UserInput/) | ✅ Done | `prompt()` in the browser, `readline`, `prompt-sync`, reading stdin with `fs` |
-| 09 | for Loop | [09_chapter_Loops](09_chapter_loops/) | ✅ Done | Why loops, `for (init; condition; update)`, `<` vs `<=`, zero-run and infinite loops, `if` inside a loop |
-| 10 | while Loop | [10_chapter_Loops_WHILE](10_chapter_loops_While/) | ✅ Done | `while`, retry counters, `while (true)` with `break` |
-| 11 | do...while and Nested Loops | [11_chapter_Loops_DoWhile](11_chapter_loops_DoWhile/) | ✅ Done | `do...while`, `while` vs `do...while`, nested `for` loops |
-| 12 | Arrays | [12_chapters_Arrays](12_chapter_Arrays/) | ✅ Done | Index, `length`, `at()`, creating arrays, `push`/`pop`/`shift`/`unshift`/`splice`, `indexOf`/`includes`/`find`, `for...of`/`forEach`, `map`/`filter`, `sort`, `slice`, `concat` and spread, `every`/`some`, copy vs reference, destructuring |
+| 09 | for Loop | [09_chapter_Loops](09_chapter_Loops/) | ✅ Done | Why loops, `for (init; condition; update)`, `<` vs `<=`, zero-run and infinite loops, `if` inside a loop |
+| 10 | while Loop | [10_chapter_Loops_WHILE](10_chapter_Loops_WHILE/) | ✅ Done | `while`, retry counters, `while (true)` with `break` |
+| 11 | do...while and Nested Loops | [11_chapter_Loops_DoWhile](11_chapter_Loops_DoWhile/) | ✅ Done | `do...while`, `while` vs `do...while`, nested `for` loops |
+| 12 | Arrays | [12_chapters_Arrays](12_chapters_Arrays/) | ✅ Done | Index, `length`, `at()`, creating arrays, `push`/`pop`/`shift`/`unshift`/`splice`, `indexOf`/`includes`/`find`, `for...of`/`forEach`, `map`/`filter`, `sort`, `slice`, `concat` and spread, `every`/`some`, copy vs reference, destructuring |
 | 13 | Functions | [13_chapter_Functions](13_chapter_Functions/) | ✅ Done | Defining and calling, the 4 function types, expressions and arrow functions, IIFE, rest and spread, `return` |
 | 14 | var, let, const: Scope, Hoisting and TDZ | [14_chapter_Var_Let_Const_Hoisting_TDZ](14_chapter_Var_Let_Const_Hoisting_TDZ/) | ✅ Done | Function scope vs block scope, shadowing, `const`, hoisting, the TDZ, `typeof` in the TDZ, redeclaring `var` |
-| 15 | Closures | [15_chapter_Functions_Closure](15_chapter_Function_closure/) | ✅ Done | Inner functions that remember the outer function's variables |
-| 16 | Strings | [16_chapter_String](16_chapter_JS_String/) | ✅ Done | Quotes and template literals, `String()`, `length`, index, `at()`, `charAt()`, `includes`, `startsWith`, `endsWith`, `indexOf` |
-| 17 | Objects | [17_Objects_JS](17_chapter_JS_Objects/) | ✅ Done | Keys and values, dot vs bracket, value vs reference, nested objects, methods and `this`, adding and deleting properties, shallow vs deep copy |
-| 18 | Multi-Dimensional Arrays and Patterns | [18_Multi_Dimensions_Array](18_chapter_MultiDimensional_Array/) | ✅ Done | 2D arrays, `grid[row][col]`, nested loops over a grid, row totals with `map` and `reduce`, triangle and pyramid star patterns |
-| 19 | Callbacks | [19_Callback](19_chapter_Callback_Function/) | ✅ Done | Passing functions, sync vs async callbacks, `setTimeout`, callback hell |
-| 20 | Promises | [20_Promise](20_chapter_Promise/) | ✅ Done | `then`, `catch`, `finally`, chaining, `Promise.all`, `allSettled`, `race`, interview drills |
-| 21 | Async and Await | [21_Async_Await](21_chapter_Async_Await/) | ✅ Done | `async` functions, `await`, `try/catch/finally`, `await` in Playwright tests, sequential vs parallel, retries, interview drills |
-| 22 | Export and Import | [22_Export_Import](22_chapter_Export_Import/) | ✅ Done | Named exports, `import { }`, renaming with `as`, default vs named exports |
-| 23 | Classes and Objects | [23_Class_Objects](23_chpater_Class_Objects/) | ✅ Done | `class`, `new`, private `#` fields, methods |
-| 24 | Playwright | [24_Playwright](24_chapter_Playwright/) | 🟡 In progress | A real Playwright project: config, first tests, running them in three browsers |
-| 25 | Constructors, Fields and Static Members | [25_Class_Object_Constructor](25_chapter_constructor/) | ✅ Done | `constructor`, public and private `#` fields, classes for test code, `static` fields and methods |
-| 26 | Encapsulation | [26_OOPs_Encapsulation](26_chapter_OOPs_Encapsulation/) | ✅ Done | Private fields with getters and setters, guarded setters, private static fields, default parameters |
-| 27 | Inheritance | [27_OOPs_Inheritance](27_chapter_OOPs_Inheritance/) | ✅ Done | `extends`, `super()`, `super.method()`, overriding, one call that behaves differently per class, multilevel, mixins |
-| 28 | Polymorphism | [28_OOPs_Polymorphism](28_chapter_OOPs_Polymorphism/) | ✅ Done | Runtime polymorphism (overriding); why JavaScript has no method overloading |
-| 29 | Interview Questions | [29_IQ](29_chapter_InterviewQuestions/) | ✅ Done | `super` chains, method chaining with `return this` |
-| 30 | TypeScript Setup | [30_Typescript](30_chapter_Typescript_File_Execution/) | ✅ Done | Compiling `.ts` to `.js` with `tsc`, `tsconfig.json`, running `.ts` with Node |
-| 31 | TypeScript Basics | [31_Typescript](31_chapter_Typescript/) | ✅ Done | Type annotations, basic types, `any` vs `unknown`, typed functions and objects, `void`, `never` |
-| 32 | Interfaces and Enums | [32_Abstraction_OOPs](#chapter-32-interfaces-and-enums) | ✅ Done | `interface`, `extends`, optional `?` and `readonly` properties, function interfaces, `implements`, string `enum` |
-| 33 | Generics | [33_OOPs_Generic](#chapter-33-generics) | ✅ Done | Generic functions `<T>`, generic classes, typed API response wrapper, `!` non-null assertion |
-| 34 | Access Modifiers | [34_private_public_protected](#chapter-34-access-modifiers) | ✅ Done | `public`, `private`, `protected`, a protected `BasePage`, `private readonly` config |
-| 35 | Abstract Classes | [35_TS_Abstract_Class](#chapter-35-abstract-classes) | 🟡 In progress | `abstract` classes and methods, ready-made methods in the same parent |
+| 15 | Closures | [15_chapter_Functions_Closure](15_chapter_Functions_Closure/) | ✅ Done | Inner functions that remember the outer function's variables |
+| 16 | Strings | [16_chapter_String](16_chapter_String/) | ✅ Done | Quotes and template literals, `String()`, `length`, index, `at()`, `charAt()`, `includes`, `startsWith`, `endsWith`, `indexOf` |
+| 17 | Objects | [17_Objects_JS](17_Objects_JS/) | ✅ Done | Keys and values, dot vs bracket, value vs reference, nested objects, methods and `this`, adding and deleting properties, shallow vs deep copy |
+| 18 | Multi-Dimensional Arrays and Patterns | [18_Multi_Dimensions_Array](18_Multi_Dimensions_Array/) | ✅ Done | 2D arrays, `grid[row][col]`, nested loops over a grid, row totals with `map` and `reduce`, triangle and pyramid star patterns |
+| 19 | Callbacks | [19_Callback](19_Callback/) | ✅ Done | Passing functions, sync vs async callbacks, `setTimeout`, callback hell |
+| 20 | Promises | [20_Promise](20_Promise/) | ✅ Done | `then`, `catch`, `finally`, chaining, `Promise.all`, `allSettled`, `race`, interview drills |
+| 21 | Async and Await | [21_Async_Await](21_Async_Await/) | ✅ Done | `async` functions, `await`, `try/catch/finally`, `await` in Playwright tests, sequential vs parallel, retries, interview drills |
+| 22 | Export and Import | [22_Export_Import](22_Export_Import/) | ✅ Done | Named exports, `import { }`, renaming with `as`, default vs named exports |
+| 23 | Classes and Objects | [23_Class_Objects](23_Class_Objects/) | ✅ Done | `class`, `new`, private `#` fields, methods |
+| 24 | Playwright | [24_Playwright](24_Playwright/) | 🟡 In progress | A real Playwright project: config, first tests, running them in three browsers |
+| 25 | Constructors, Fields and Static Members | [25_Class_Object_Constructor](25_Class_Object_Constructor/) | ✅ Done | `constructor`, public and private `#` fields, classes for test code, `static` fields and methods |
+| 26 | Encapsulation | [26_OOPs_Encapsulation](26_OOPs_Encapsulation/) | ✅ Done | Private fields with getters and setters, guarded setters, private static fields, default parameters |
+| 27 | Inheritance | [27_OOPs_Inheritance](27_OOPs_Inheritance/) | ✅ Done | `extends`, `super()`, `super.method()`, overriding, one call that behaves differently per class, multilevel, mixins |
+| 28 | Polymorphism | [28_OOPs_Polymorphism](28_OOPs_Polymorphism/) | ✅ Done | Runtime polymorphism (overriding); why JavaScript has no method overloading |
+| 29 | Interview Questions | [29_IQ](29_IQ/) | ✅ Done | `super` chains, method chaining with `return this` |
+| 30 | TypeScript Setup | [30_Typescript](30_Typescript/) | ✅ Done | Compiling `.ts` to `.js` with `tsc`, `tsconfig.json`, running `.ts` with Node |
+| 31 | TypeScript Basics | [31_Typescript](31_Typescript/) | ✅ Done | Type annotations, basic types, `any` vs `unknown`, typed functions and objects, `void`, `never` |
+| 32 | Interfaces and Enums | [32_Abstraction_OOPs](32_Abstraction_OOPs/) | ✅ Done | `interface`, `extends`, optional `?` and `readonly` properties, function interfaces, `implements`, string `enum` |
+| 33 | Generics | [33_OOPs_Generic](33_OOPs_Generic/) | ✅ Done | Generic functions `<T>`, generic classes, typed API response wrapper, `!` non-null assertion |
+| 34 | Access Modifiers | [34_private_public_protected](34_private_public_protected/) | ✅ Done | `public`, `private`, `protected`, a protected `BasePage`, `private readonly` config |
+| 35 | Abstract Classes | [35_TS_Abstract_Class](35_TS_Abstract_Class/) | 🟡 In progress | `abstract` classes and methods, ready-made methods in the same parent |
 
 ---
 
 ## Project Structure
 
 ```text
-LearningPlaywright/
+LearnJSTSPlaywright4x/
 ├── README.md
 ├── .gitignore
 ├── package.json                            # One dependency: prompt-sync (chapter 08)
 ├── tsconfig.json                           # TypeScript settings (tsc --init defaults, strict)
 ├── package-lock.json
 ├── assets/images/                          # Banner and chapter cheat-sheet images used in this README
-├── 00_Learning/                            # Short explainer notes (see Learning Notes below)
+├── 00_learning/                            # Short explainer notes (see Learning Notes below)
 │   ├── Default vs Named Exports.pdf        # The same explainer, saved from the browser (landscape)
 │   ├── any_vs_unknown_typescript.md        # any vs unknown in TypeScript, in tables
 │   ├── chatAt_vs_At_string.md              # charAt(i) vs at(i)
@@ -304,17 +304,17 @@ LearningPlaywright/
 │   ├── object_reference_copy_eli5.html     # ELI5 picture page: why let b = a changes a
 │   ├── playwright_page_methods_await.md    # Every page. method and whether it needs await
 │   └── rarely_needed_string_methods.md     # isWellFormed, normalize, legacy HTML wrappers
-├── 00_chapter_Prompt_Engg/
+├── 00_chapter_Prompt_Eng/
 │   ├── 00_RICE_POT_FullForm.md             # What each RICE-POT letter means
 │   ├── 01_RICE_POT_Prompt.md               # Worked prompt: Salesforce login (Selenium + TestNG)
 │   ├── 02_Problem_Statement.md             # The objective the prompt solves
 │   ├── 03_Anti_Hallucinations.md           # Version anchors, negative constraints, self-checks
 │   ├── 04_RICE_POT_Generic_QA_Template.md  # Reusable template: test plans, cases, automation
-│   └── Selenium_Framwork/                 # The framework the prompt produced (Java 17, TestNG)
+│   └── Selenium_Framework/                 # The framework the prompt produced (Java 17, TestNG)
 ├── 01_chapter_JS_Basics/
 │   ├── 01_HelloWorld.js                    # First program: console.log
 │   └── 02_Math.js                          # Arithmetic expressions
-├── 02_chapter_JS_keyword_Identifiers/
+├── 02_chapter_JS_Keywrods_Identifiers/
 │   ├── 03_js_engine.js                     # How V8 runs a file, hot code and JIT
 │   ├── 04_letengine.js                     # Smallest program: one let declaration
 │   ├── 05_KW_IND.js                        # Keyword vs identifier: var, let, const
@@ -352,7 +352,7 @@ LearningPlaywright/
 │   ├── 35_IQ.js                            # Chained ternary: HTTP status categories
 │   ├── 36_IQ.js                            # Chained ternary: temperature bands
 │   └── 37_TypeOf.js                        # typeof on strings and numbers
-├── 05_chapter_JS_Incre_Decre_Op/
+├── 05_chapter_JS_Incre_Decr_Op/
 │   ├── 38_ID_Op.js                         # Pre-increment: ++a
 │   ├── 39_ID.js                            # Post-increment: a++
 │   ├── 40_IQ.js                            # ++a + a
@@ -361,7 +361,7 @@ LearningPlaywright/
 │   ├── 43_De.js                            # Pre-decrement: --a
 │   ├── 44.js                               # Post-decrement: a--
 │   └── 45_Nullish.js                       # ?? : fallback only for null / undefined
-├── 06_chapter_Conditonal_Statement/
+├── 06_chatper_if_else_statement_Condition/
 │   ├── 46_IF.js                            # if / else: Go Goa or No Goa
 │   ├── 47_IF_Else_Nested.js                # An if inside an if
 │   ├── 48_TO_IfElse.js                     # Same decision as a ternary and as if / else
@@ -381,7 +381,7 @@ LearningPlaywright/
 │   ├── 60_Node_UI.js                       # readline: built into Node
 │   ├── 61_Prompt_sync.js                   # prompt-sync: synchronous prompt in Node
 │   └── 62_FS_readFile.js                   # fs.readFileSync(0): read piped stdin
-├── 09_chapter_loops/
+├── 09_chapter_Loops/
 │   ├── 63_Loop.js                          # Printing 1 to 10 by hand: why loops exist
 │   ├── 64_For_loop.js                      # for loop: init, condition, update (ICU)
 │   ├── 65_Foor_Loop.js                     # (commented out) any valid name works as the counter
@@ -389,17 +389,17 @@ LearningPlaywright/
 │   ├── 67_iq.js                            # (commented out) _1 as a counter, a loop that never runs
 │   ├── 68_IQ.js                            # (commented out) no condition: infinite loop
 │   └── 69_IQ.js                            # if / else inside a for loop
-├── 10_chapter_loops_While/
+├── 10_chapter_Loops_WHILE/
 │   ├── 70.js                               # while loop: ICU spread over three lines
 │   ├── 71_IQ.js                            # Retry counter: 3 attempts
 │   ├── 72.js                               # Count 1 to 15 with while
 │   └── 73_break.IQ.js                      # while (true) stopped by break
-├── 11_chapter_loops_DoWhile/
+├── 11_chapter_Loops_DoWhile/
 │   ├── 74.js                               # do...while retry: body first, check after
 │   ├── 75_IQ.js                            # do...while runs once even when the condition is false
 │   ├── 76_Nested.js                        # Nested for loops: a 3 x 3 grid
 │   └── 77_IQ.js                            # for loop false at the start: 0 runs
-├── 12_chapter_Arrays/
+├── 12_chapters_Arrays/
 │   ├── 78_Array.js                         # Index, at(-1), length
 │   ├── 79_Arrays.js                        # typeof [] is "object", [-1] vs at(-1)
 │   ├── 80_Arrays.js                        # Out-of-range index gives undefined
@@ -454,13 +454,13 @@ LearningPlaywright/
 │   ├── 125_let_tds.js                      # The TDZ: ReferenceError before let's line
 │   ├── 126_Var.js                          # var can be declared again with no error
 │   └── 127_TDZ_TypeOf.js                   # typeof on an undeclared name
-├── 15_chapter_Function_closure/
+├── 15_chapter_Functions_Closure/
 │   └── 128_Closure.js                      # An inner function remembers the outer variable
-├── 16_chapter_JS_String/
+├── 16_chapter_String/
 │   ├── 129_String.js                       # Quotes, template literals, String()
 │   ├── 130_String_Fn.js                    # length, [index], at(), charAt(), charCodeAt()
 │   └── 131_String_Search.js                # includes, startsWith, endsWith, indexOf
-├── 17_chapter_JS_Objects/
+├── 17_Objects_JS/
 │   ├── 132_Objects.js                      # Dot vs bracket access, keys are case-sensitive
 │   ├── 133_Object_Copy.js                  # let b = a copies the reference
 │   ├── 134.js                              # A big nested test-data object with methods
@@ -469,7 +469,7 @@ LearningPlaywright/
 │   ├── 137_Config.js                       # Build a config object, overwrite, delete
 │   ├── 138_Call_By_Ref_By_Value.js         # Primitives copy the value, objects the reference
 │   └── 139_Shallow_Copy_Deep_Copy.js       # Reference vs ...spread vs structuredClone
-├── 18_chapter_MultiDimensional_Array/
+├── 18_Multi_Dimensions_Array/
 │   ├── 140_MDArrays.js                     # A 1D array (a plain list)
 │   ├── 141_2D.js                           # A 3 x 3 grid: grid[row][col], rows and columns
 │   ├── 142_REAL_Exmaple.js                 # Nested loops over a test-results matrix
@@ -477,7 +477,7 @@ LearningPlaywright/
 │   ├── 144_Right_Hand_Pattern.js           # Right triangle: 1, 2, 3 stars
 │   ├── 145_Left_Hand_Triablge_Pattern.js   # Upside-down triangle: 3, 2, 1 stars
 │   └── 146_Pyamid_Pattern.js               # Centered pyramid: spaces + stars
-├── 19_chapter_Callback_Function/
+├── 19_Callback/
 │   ├── 147_Callback.js                     # Callback as named, anonymous and arrow function
 │   ├── 148_More_CB.js                      # A test() that takes a callback, like Playwright's
 │   ├── 149_CB_Sync.js                      # forEach: a synchronous callback
@@ -486,7 +486,7 @@ LearningPlaywright/
 │   ├── 152_REAL_QA.js                      # Shape of a 10-step callback pyramid (demo only)
 │   ├── 153_Callbacl_Return.js              # A callback that returns a value
 │   └── 154_Pyramid_DOOM.js                 # Pyramid of doom in four steps
-├── 20_chapter_Promise/
+├── 20_Promise/
 │   ├── 155_Promise.js                      # resolve, reject, then, catch
 │   ├── 156_Promise_Finally.js              # finally always runs
 │   ├── 157_Promise_Improve.js              # The login flow as a promise chain
@@ -494,7 +494,7 @@ LearningPlaywright/
 │   ├── 159_Promise.Settle.js               # Promise.allSettled: report every result
 │   ├── 160_Promise.race.js                 # Promise.race: first to finish wins
 │   └── 161_IQ.js                           # Interview drills: chains, throw, finally
-├── 21_chapter_Async_Await/
+├── 21_Async_Await/
 │   ├── 162_Async_Await.js                  # async function + await on an API call
 │   ├── 163_AA.js                           # An async function's promise, try/catch/finally
 │   ├── 164_Playwright.spec.ts              # await page.goto in a real Playwright test
@@ -505,21 +505,21 @@ LearningPlaywright/
 │   ├── 169_IQ.js                           # Interview drills: then, await, steps in order
 │   ├── 170_IQ.js                           # Interview drills: try, catch, finally
 │   └── 171_IQ.js                           # Interview drill: prints A, B, D, C
-├── 22_chapter_Export_Import/
+├── 22_Export_Import/
 │   ├── testutils.js                        # Named exports: BASE_URL, formatUpperCaseString
 │   ├── 172_IE.js                           # import { BASE_URL, formatUpperCaseString }
 │   ├── utils.js                            # Another BASE_URL, formatTestName (plus a LoginPage sketch)
 │   ├── 173.js                              # Renaming imports with as
 │   ├── logs/logger.js                      # export default log, plus named logBetter, logBetter2
 │   └── 174_Logs.js                         # Importing a default and named exports
-├── 23_chpater_Class_Objects/
+├── 23_Class_Objects/
 │   └── 175_Class.js                        # class Person: private # fields, a constructor, methods, new
-├── 24_chapter_Playwright/                          # Its own Playwright project (run commands inside it)
+├── 24_Playwright/                          # Its own Playwright project (run commands inside it)
 │   ├── package.json                        # @playwright/test
 │   ├── playwright.config.ts                # testDir, retries, reporter, 3 browser projects
 │   ├── tests/example.spec.ts               # Two tests against playwright.dev
 │   └── .gitignore                          # node_modules, test-results, playwright-report
-├── 25_chapter_constructor/
+├── 25_Class_Object_Constructor/
 │   ├── 176_Con.js                          # Constructor sets a public field and a private #apiKey
 │   ├── 177_IQ.js                           # A constructor with a parameter: each Car gets its name
 │   ├── 178_IQ.js                           # (commented out) two constructors: SyntaxError
@@ -532,7 +532,7 @@ LearningPlaywright/
 │   ├── 185_IQ.js                           # static method summary() vs an instance method
 │   ├── 186_REAL.js                         # static collegeName on class Student
 │   └── 187.js                              # A class field (b;) set in the constructor
-├── 26_chapter_OOPs_Encapsulation/
+├── 26_OOPs_Encapsulation/
 │   ├── 188_Encapsulation.js                # Private #child1 with getChild / setChild
 │   ├── 189.js                              # Private #engine with a getter and a setter
 │   ├── 190_Bank.ecap.js                    # A setter that only lets the cashier change #balance
@@ -540,7 +540,7 @@ LearningPlaywright/
 │   ├── 192_IQ.js                           # class Bug: title, severity, display()
 │   ├── 193.iQ.js                           # Default constructor parameters: staging:3000
 │   └── 194.IQ.js                           # class User: greet()
-├── 27_chapter_OOPs_Inheritance/
+├── 27_OOPs_Inheritance/
 │   ├── 01_Single_Inheritance/
 │   │   ├── 195_SI.js                       # Son extends Father: inherits eat()
 │   │   ├── 196_SI_REAL.js                  # LoginPage extends BasePage
@@ -559,18 +559,18 @@ LearningPlaywright/
 │   │   └── 206_HI.js                       # Son1, Son2, Son3 all extend Father
 │   └── 05_Hybrid_Inheritance/
 │       └── 207_Hybird.js                   # A note, not runnable code
-├── 28_chapter_OOPs_Polymorphism/
+├── 28_OOPs_Polymorphism/
 │   ├── Compile_Time/208.js                 # (empty)
 │   └── Run_Time/207_RTP.js                 # APIPage overrides BaseTest.setup()
-├── 29_chapter_InterviewQuestions/
+├── 29_IQ/
 │   ├── 209.js                              # class Bug: display()
 │   ├── 210.js                              # super.who() chain: C>B>A
 │   ├── 211.js                              # Method chaining with return this
 │   └── 212.js                              # (commented-out TypeScript)
-├── 30_chapter_Typescript_File_Execution/
+├── 30_Typescript/
 │   ├── 213.ts                              # A typed variable
 │   └── 213.js                              # What tsc compiled it to
-├── 31_chapter_Typescript/
+├── 31_Typescript/
 │   ├── 214.ts                              # First TypeScript file
 │   ├── 215_Basic.ts                        # Basic types, arrays, any, unknown
 │   ├── 216_Fn.ts                           # Typed parameters and return types
@@ -612,14 +612,14 @@ LearningPlaywright/
 You only need [Node.js](https://nodejs.org/) 18 or newer. Chapter 08 uses one npm package ([prompt-sync](https://www.npmjs.com/package/prompt-sync)), so run `npm install` once after cloning.
 
 ```bash
-git clone https://github.com/PramodDutta/LearningPlaywright.git
-cd LearningPlaywright
+git clone https://github.com/PramodDutta/LearnJSTSPlaywright4x.git
+cd LearnJSTSPlaywright4x
 npm install                                 # installs prompt-sync for chapter 08
 node --version                              # v18+ (tested on v22)
 node 01_chapter_JS_Basics/01_HelloWorld.js  # Hello World!
 ```
 
-Every `.js` lesson runs the same way: `node <chapter folder>/<file>.js`. The `.spec.ts` files in Chapter 21 run with Playwright instead (see lesson 164). Chapter 24 is its own Playwright project: `cd 24_chapter_Playwright && npm install && npx playwright install && npx playwright test`. The `.ts` lessons in Chapters 30 to 35 run directly on Node 22 (`node 31_chapter_Typescript/214.ts`), or compile them first with `tsc` (lesson 213). Files with an `enum` need `node --experimental-transform-types` (lesson 228).
+Every `.js` lesson runs the same way: `node <chapter folder>/<file>.js`. The `.spec.ts` files in Chapter 21 run with Playwright instead (see lesson 164). Chapter 24 is its own Playwright project: `cd 24_Playwright && npm install && npx playwright install && npx playwright test`. The `.ts` lessons in Chapters 30 to 35 run directly on Node 22 (`node 31_Typescript/214.ts`), or compile them first with `tsc` (lesson 213). Files with an `enum` need `node --experimental-transform-types` (lesson 228).
 
 ---
 
@@ -634,9 +634,9 @@ Every `.js` lesson runs the same way: `node <chapter folder>/<file>.js`. The `.s
 **Why:** A one-line prompt like "write Selenium code" gets you outdated APIs and invented methods; RICE-POT plus explicit anti-hallucination rules pins the model to real versions, real patterns, and a fixed output shape.
 
 **Q&A: why use this?**
-- **Q: When do I reach for it?** A: Any time you ask an AI for a framework, test plan, or test cases. The [generic QA template](00_chapter_Prompt_Engg/04_RICE_POT_Generic_QA_Template.md) covers all four task types.
+- **Q: When do I reach for it?** A: Any time you ask an AI for a framework, test plan, or test cases. The [generic QA template](00_chapter_Prompt_Eng/04_RICE_POT_Generic_QA_Template.md) covers all four task types.
 - **Q: What does it replace?** A: Ad-hoc, one-line prompts that leave the model to guess your stack, your versions, and what "done" looks like.
-- **Q: What's the gotcha?** A: A well-structured prompt can still produce invented APIs. Pin library versions and add "do NOT" rules ([03_Anti_Hallucinations.md](00_chapter_Prompt_Engg/03_Anti_Hallucinations.md)), then review the code before trusting it.
+- **Q: What's the gotcha?** A: A well-structured prompt can still produce invented APIs. Pin library versions and add "do NOT" rules ([03_Anti_Hallucinations.md](00_chapter_Prompt_Eng/03_Anti_Hallucinations.md)), then review the code before trusting it.
 
 ```mermaid
 flowchart LR
@@ -646,10 +646,10 @@ flowchart LR
     LLM --> D[Draft code]
     D --> V{Versions pinned?<br/>No invented APIs?}
     V -->|No| FIX[Tighten constraints] --> LLM
-    V -->|Yes| F[Selenium_Framwork/]
+    V -->|Yes| F[Selenium_Framework/]
 ```
 
-The anti-hallucination block from [03_Anti_Hallucinations.md](00_chapter_Prompt_Engg/03_Anti_Hallucinations.md), ready to paste under any RICE-POT prompt:
+The anti-hallucination block from [03_Anti_Hallucinations.md](00_chapter_Prompt_Eng/03_Anti_Hallucinations.md), ready to paste under any RICE-POT prompt:
 
 ```markdown
 Role: Senior SDET Automation Architect.
@@ -665,7 +665,7 @@ Constraints & Anti-Hallucination Rules:
 4. Completeness: Ensure all import statements are fully qualified and valid.
 ```
 
-The full result of this prompt lives in [Selenium_Framwork/](00_chapter_Prompt_Engg/Selenium_Framwork/).
+The full result of this prompt lives in [Selenium_Framework/](00_chapter_Prompt_Eng/Selenium_Framework/README.md).
 
 ---
 
@@ -773,7 +773,7 @@ flowchart LR
 ```
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/03_js_engine.js
+// 02_chapter_JS_Keywrods_Identifiers/03_js_engine.js
 let a = 10;
 console.log(a);
 
@@ -789,7 +789,7 @@ console.log(a);
 ```
 
 ```bash
-$ node 02_chapter_JS_keyword_Identifiers/03_js_engine.js
+$ node 02_chapter_JS_Keywrods_Identifiers/03_js_engine.js
 10
 ```
 
@@ -826,7 +826,7 @@ flowchart TD
 | Use before the declaration line | `undefined` | ❌ `ReferenceError` | ❌ `ReferenceError` |
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/05_KW_IND.js
+// 02_chapter_JS_Keywrods_Identifiers/05_KW_IND.js
 var v = 10;   // keyword: var,   identifier: v
 let l = 10;   // keyword: let,   identifier: l
 const c = 10; // keyword: const, identifier: c
@@ -859,7 +859,7 @@ flowchart TD
 ```
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/06_KW_IND_Rules.js (excerpt)
+// 02_chapter_JS_Keywrods_Identifiers/06_KW_IND_Rules.js (excerpt)
 var a = 10;
 var $ = 10;               // $ alone is a valid name
 var _a = 23;
@@ -904,7 +904,7 @@ flowchart LR
 | Hungarian | `bActive` | Legacy code only |
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/07_IND_Rules2.js (excerpt)
+// 02_chapter_JS_Keywrods_Identifiers/07_IND_Rules2.js (excerpt)
 let userName = "camelCase";          // 1. camelCase
 let isLoggedIn = true;
 
@@ -940,7 +940,7 @@ flowchart LR
 ```
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/08_Comments.js
+// 02_chapter_JS_Keywrods_Identifiers/08_Comments.js
 // This is a single-line comment, it will be ignored
 // this line will not be executed
 
@@ -966,7 +966,7 @@ var g = 10; // cmd + /, ctrl + /
 **Why:** These questions check whether you know the actual rule or only the everyday cases, and the edge cases (Unicode, escapes) are where people get caught.
 
 **Q&A: why use this?**
-- **Q: When do I reach for it?** A: Before an interview, or when a reviewer asks "is that even legal?". Run `node 02_chapter_JS_keyword_Identifiers/09_IQ.js`: it exits silently, which proves every uncommented line is valid.
+- **Q: When do I reach for it?** A: Before an interview, or when a reviewer asks "is that even legal?". Run `node 02_chapter_JS_Keywrods_Identifiers/09_IQ.js`: it exits silently, which proves every uncommented line is valid.
 - **Q: What does it replace?** A: Memorising a list. It is the same rule as lesson 06, applied to Unicode: `café` and `变量` are valid because `é` and `变` count as letters.
 - **Q: What's the gotcha?** A: `let A = ...` declares a variable named `A`, because the escape is decoded before the name is checked. And `Function` is a built-in, not a reserved word: `let Function = "x"` runs and shadows the global. Reserved words such as `class` or `let` are the ones that fail.
 
@@ -986,7 +986,7 @@ flowchart LR
 ```
 
 ```js
-// 02_chapter_JS_keyword_Identifiers/09_IQ.js (excerpt)
+// 02_chapter_JS_Keywrods_Identifiers/09_IQ.js (excerpt)
 let validName = "starts with letter";
 let _private = "starts with underscore";
 let $jquery = "starts with dollar sign";
@@ -1693,7 +1693,7 @@ flowchart LR
 | `let b = a--;` | 10 | 9 |
 
 ```js
-// 05_chapter_JS_Incre_Decre_Op/38_ID_Op.js: pre-increment
+// 05_chapter_JS_Incre_Decr_Op/38_ID_Op.js: pre-increment
 let a = 10;
 let b = ++a;          // a becomes 11, then b gets 11
 console.log(b, a);    // 11 11
@@ -1733,7 +1733,7 @@ flowchart LR
 | `i++ + ++i` (i = 1) | 1 + 3 | 4 | i = 3 |
 
 ```js
-// 05_chapter_JS_Incre_Decre_Op/40_IQ.js
+// 05_chapter_JS_Incre_Decr_Op/40_IQ.js
 let a = 10;
 console.log(++a + a);        // 22  (11 + 11)
 console.log(a);              // 11
@@ -1776,7 +1776,7 @@ flowchart TD
 | `"Pramod"` | `"Pramod"` | `"Pramod"` |
 
 ```js
-// 05_chapter_JS_Incre_Decre_Op/45_Nullish.js (commented examples switched on)
+// 05_chapter_JS_Incre_Decr_Op/45_Nullish.js (commented examples switched on)
 let amul = null;
 let val = amul ?? "NANDANI Milk";
 console.log(val);            // NANDANI Milk
@@ -1814,7 +1814,7 @@ flowchart TD
 ```
 
 ```js
-// 06_chapter_Conditonal_Statement/46_IF.js (plus a falsy check)
+// 06_chatper_if_else_statement_Condition/46_IF.js (plus a falsy check)
 let age = 16;
 if (age > 18) {
     console.log("Go Goa");
@@ -1849,7 +1849,7 @@ flowchart TD
 ```
 
 ```js
-// 06_chapter_Conditonal_Statement/47_IF_Else_Nested.js
+// 06_chatper_if_else_statement_Condition/47_IF_Else_Nested.js
 let age = 27;
 if (age > 18) {
     console.log("Goa Check!");
@@ -1889,7 +1889,7 @@ flowchart LR
 | Best for | Picking one of two values | Running one of two blocks |
 
 ```js
-// 06_chapter_Conditonal_Statement/48_TO_IfElse.js
+// 06_chatper_if_else_statement_Condition/48_TO_IfElse.js
 let age = 20;
 let result = age > 21 ? "Drive" : "No Able to DRIve";   // a value
 
@@ -1944,7 +1944,7 @@ flowchart TD
 | 0 | F | Grade F - Fail ✅ |
 
 ```js
-// 06_chapter_Conditonal_Statement/49_Multiple_ifelse.js (code part)
+// 06_chatper_if_else_statement_Condition/49_Multiple_ifelse.js (code part)
 let score = 95;
 
 if (score > 100 || score < 0) {
@@ -2382,13 +2382,13 @@ flowchart TD
 ```
 
 ```js
-// 09_chapter_loops/63_Loop.js: the slow way
+// 09_chapter_Loops/63_Loop.js: the slow way
 console.log(1);
 console.log(2);
 console.log(3);
 // ... one line per number, all the way to 10
 
-// 09_chapter_loops/64_For_loop.js: the loop way
+// 09_chapter_Loops/64_For_loop.js: the loop way
 // ICU: INIT let i = 0, CONDITION i < 10, UPDATE ++i
 for (let i = 0; i < 10; ++i) {
     console.log(i);   // 0 1 2 ... 9
@@ -2423,7 +2423,7 @@ flowchart TD
 | `for (let i = 0; ; i++)` | 0, 1, 2, ... forever | ∞ |
 
 ```js
-// 09_chapter_loops/66_iq.JS
+// 09_chapter_Loops/66_iq.JS
 for (let somya = 1; somya <= 10; somya++) {
     console.log(somya);   // 1 2 3 ... 10
 }
@@ -2466,7 +2466,7 @@ flowchart TD
 ```
 
 ```js
-// 09_chapter_loops/69_IQ.js
+// 09_chapter_Loops/69_IQ.js
 for (let somya = 0; somya < 18; ++somya) {
     if (somya > 15) {
         console.log("Gift from papa, iphone this year")   // somya = 16, 17
@@ -2510,14 +2510,14 @@ flowchart TD
 | Best when | You know the count | You repeat until something changes |
 
 ```js
-// 10_chapter_loops_While/70.js
+// 10_chapter_Loops_WHILE/70.js
 let i = 0;            // Init
 while (i < 10) {      // Condition
     console.log(i);   // 0 1 2 ... 9
     i++;              // Update
 }
 
-// 10_chapter_loops_While/71_IQ.js: a retry counter
+// 10_chapter_Loops_WHILE/71_IQ.js: a retry counter
 let attempts = 0;
 while (attempts < 3) {
     console.log("Attempt", attempts);   // Attempt 0, Attempt 1, Attempt 2
@@ -2548,7 +2548,7 @@ flowchart TD
 ```
 
 ```js
-// 10_chapter_loops_While/73_break.IQ.js
+// 10_chapter_Loops_WHILE/73_break.IQ.js
 let age = 7;
 while (true) {
     if (age > 10) {
@@ -2585,7 +2585,7 @@ flowchart TD
 ```
 
 ```js
-// 11_chapter_loops_DoWhile/74.js
+// 11_chapter_Loops_DoWhile/74.js
 let retry = 0;
 
 do {
@@ -2625,7 +2625,7 @@ flowchart LR
 | `do...while` | After each pass | 1 run (prints 10) |
 
 ```js
-// 11_chapter_loops_DoWhile/75_IQ.js (with the while version switched on)
+// 11_chapter_Loops_DoWhile/75_IQ.js (with the while version switched on)
 let a = 10;
 while (a < 10) {          // checked first: false, so the body never runs
     console.log(a);
@@ -2638,7 +2638,7 @@ do {
     b++;
 } while (b < 10);         // checked after: 11 < 10 is false, stop
 
-// 11_chapter_loops_DoWhile/77_IQ.js
+// 11_chapter_Loops_DoWhile/77_IQ.js
 let count = 0;
 for (let i = 5; i < 5; i++) {
     count++;
@@ -2673,7 +2673,7 @@ flowchart TD
 | **`i = 2`** | `2 0` | `2 1` | `2 2` |
 
 ```js
-// 11_chapter_loops_DoWhile/76_Nested.js
+// 11_chapter_Loops_DoWhile/76_Nested.js
 for (let i = 0; i < 3; i++) {
     for (let j = 0; j < 3; j++) {
         console.log(i, j);   // 0 0, 0 1, 0 2, 1 0, ... 2 2
@@ -2704,7 +2704,7 @@ flowchart LR
 ```
 
 ```js
-// 12_chapter_Arrays/78_Array.js
+// 12_chapters_Arrays/78_Array.js
 const browsers = ["chrome", "firefox", "webkit"];
 console.log(browsers[0]);          // chrome
 console.log(browsers.at(-1));      // webkit  (negative index)
@@ -2748,7 +2748,7 @@ flowchart TD
 | `Array.from("hello")` | `["h", "e", "l", "l", "o"]` |
 
 ```js
-// 12_chapter_Arrays/82_Create.js (with console.log added)
+// 12_chapters_Arrays/82_Create.js (with console.log added)
 let browsers = ["Chrome", "Firefox", "Safari"];
 
 let scores = new Array(3);          // [ <3 empty items> ]
@@ -2781,7 +2781,7 @@ flowchart LR
 ```
 
 ```js
-// 12_chapter_Arrays/83_Access_Modify.js
+// 12_chapters_Arrays/83_Access_Modify.js
 let statuses = ["pass", "fail", "skip"];
 
 console.log(statuses[0]);        // pass
@@ -2827,7 +2827,7 @@ flowchart LR
 | `splice(1, 0, 99)` | Anywhere | `[]` | `[1, 99, 2, 3]` |
 
 ```js
-// 12_chapter_Arrays/84_Adding_Remove.js (excerpt)
+// 12_chapters_Arrays/84_Adding_Remove.js (excerpt)
 let arr = [1, 2, 3];
 
 arr.push(4);              // add to END              [1, 2, 3, 4]
@@ -2873,14 +2873,14 @@ flowchart TD
 | `findLast(fn)`, `findLastIndex(fn)` | Same, from the end | Item, index | `undefined`, `-1` |
 
 ```js
-// 12_chapter_Arrays/86_Searching.js (with console.log added)
+// 12_chapters_Arrays/86_Searching.js (with console.log added)
 let results = ["pass", "fail", "pass", "error", "fail"];
 console.log(results.indexOf("fail"));       // 1
 console.log(results.indexOf("skip"));       // -1
 console.log(results.lastIndexOf("fail"));   // 4 (searches from the end)
 console.log(results.includes("error"));     // true
 
-// 12_chapter_Arrays/87_Find.js
+// 12_chapters_Arrays/87_Find.js
 let nums = [10, 25, 30, 45];
 console.log(nums.find(temp => temp > 20));      // 25
 console.log(nums.findIndex(n => n > 20));       // 1
@@ -2915,7 +2915,7 @@ flowchart LR
 | `for (const i in a)` | Index, as a string | ✅ (avoid for arrays) |
 
 ```js
-// 12_chapter_Arrays/88_Iterate.js (excerpt)
+// 12_chapters_Arrays/88_Iterate.js (excerpt)
 let tests = ["login", "checkout", "search"];
 
 for (let i = 0; i < tests.length; i++) {
@@ -2966,7 +2966,7 @@ flowchart LR
 | Callback returns | The new value | `true` (keep) or `false` (drop) |
 
 ```js
-// 12_chapter_Arrays/89_Arrays_Transform.js (plus a check on the original)
+// 12_chapters_Arrays/89_Arrays_Transform.js (plus a check on the original)
 let scores = [45, 82, 91, 60, 73];
 
 let grades = scores.map(i => i > 70 ? "Pass" : "Fail");
@@ -3006,18 +3006,18 @@ flowchart TD
 | `(a, b) => b - a` | `[21, 10, 2, 1]` |
 
 ```js
-// 12_chapter_Arrays/90_Array_Sorting.js
+// 12_chapters_Arrays/90_Array_Sorting.js
 let fruits = ["banana", "apple", "cherry"];
 fruits.sort();
 console.log(fruits);              // [ 'apple', 'banana', 'cherry' ]
 
-// 12_chapter_Arrays/91_Array_Sorting.js
+// 12_chapters_Arrays/91_Array_Sorting.js
 let nums = [10, 1, 21, 2];
 nums.sort();
 console.log(nums);                // [ 1, 10, 2, 21 ]  compared as text
 console.log([11, -11].sort());    // [ -11, 11 ]  "-" (code 45) comes before "1" (code 49)
 
-// 12_chapter_Arrays/92_Array_Normal_Sorting.js
+// 12_chapters_Arrays/92_Array_Normal_Sorting.js
 nums.sort((a, b) => a - b);
 console.log(nums);                // [ 1, 2, 10, 21 ]  ascending
 nums.sort((a, b) => b - a);
@@ -3027,7 +3027,7 @@ let names = ["banana", "Apple", "cherry"];
 console.log(names.sort((a, b) => a.localeCompare(b)));   // [ 'Apple', 'banana', 'cherry' ]
 ```
 
-`91_Array_Sorting.js` calls the default "Natural Sorting". Natural sorting usually means the number-aware order people expect (`file2` before `file10`); the default `sort()` is plain lexicographic order. [91_Lexicographic_Explain.md](12_chapter_Arrays/91_Lexicographic_Explain.md) walks through it character by character.
+`91_Array_Sorting.js` calls the default "Natural Sorting". Natural sorting usually means the number-aware order people expect (`file2` before `file10`); the default `sort()` is plain lexicographic order. [91_Lexicographic_Explain.md](12_chapters_Arrays/91_Lexicographic_Explain.md) walks through it character by character.
 
 ### 93: slice: Copy Part of an Array
 
@@ -3038,7 +3038,7 @@ console.log(names.sort((a, b) => a.localeCompare(b)));   // [ 'Apple', 'banana',
 **Q&A: why use this?**
 - **Q: When do I reach for it?** A: `arr.slice(0, 3)` for the first three items, `arr.slice(-2)` for the last two, `arr.slice()` for a copy of the whole array.
 - **Q: What does it replace?** A: A `for` loop that pushes a range of items, and Java's `Arrays.copyOfRange(arr, from, to)`.
-- **Q: What's the gotcha?** A: `slice` (copies, original untouched) and `splice` (lesson 84, changes the original) are easy to mix up. And the start has to land before the end: `arr.slice(-3, -5)` is `slice(2, 0)`, which returns `[]`. [93_Slice_Explain.md](12_chapter_Arrays/93_Slice_Explain.md) walks through that one.
+- **Q: What's the gotcha?** A: `slice` (copies, original untouched) and `splice` (lesson 84, changes the original) are easy to mix up. And the start has to land before the end: `arr.slice(-3, -5)` is `slice(2, 0)`, which returns `[]`. [93_Slice_Explain.md](12_chapters_Arrays/93_Slice_Explain.md) walks through that one.
 
 ```mermaid
 flowchart LR
@@ -3057,7 +3057,7 @@ flowchart LR
 | `arr.slice(-3, -5)` | `slice(2, 0)` | `[]` |
 
 ```js
-// 12_chapter_Arrays/93_Array_Slicing.js (commented examples switched on)
+// 12_chapters_Arrays/93_Array_Slicing.js (commented examples switched on)
 let arr = [1, 2, 3, 4, 5];
 
 console.log(arr.slice(1, 3));    // [ 2, 3 ]  index 1 up to (not including) 3
@@ -3090,7 +3090,7 @@ flowchart LR
 ```
 
 ```js
-// 12_chapter_Arrays/94_Array_Concat.js (plus two extra checks)
+// 12_chapters_Arrays/94_Array_Concat.js (plus two extra checks)
 let a = [1, 2];
 let b = [3, 4];
 let c = a.concat(b);
@@ -3132,7 +3132,7 @@ flowchart TD
 | `"a"` | `"string"` | `false` |
 
 ```js
-// 12_chapter_Arrays/95_ARRAY_Check.js (plus typeof for comparison)
+// 12_chapters_Arrays/95_ARRAY_Check.js (plus typeof for comparison)
 let result = Array.isArray([1, 2, 3]);
 let result1 = Array.isArray("a");
 console.log(result);              // true
@@ -3172,7 +3172,7 @@ flowchart LR
 | Empty array | `true` | `false` |
 
 ```js
-// 12_chapter_Arrays/96_Array_Transform.js (commented examples switched on)
+// 12_chapters_Arrays/96_Array_Transform.js (commented examples switched on)
 // every: ALL must pass
 console.log([80, 90, 85].every(i => i >= 70));   // true
 console.log([80, 60, 85].every(i => i >= 70));   // false (60 fails)
@@ -3219,7 +3219,7 @@ flowchart LR
 | `let b = structuredClone(a)` | ✅ | Copied (deep copy) |
 
 ```js
-// 12_chapter_Arrays/97_Array_Copy.js (adapted, plus a nested example)
+// 12_chapters_Arrays/97_Array_Copy.js (adapted, plus a nested example)
 let original = [1, 2, 3];
 let copy1 = [...original];      // new array
 let copy2 = original.slice();   // new array
@@ -3260,11 +3260,11 @@ flowchart LR
 ```
 
 ```js
-// 12_chapter_Arrays/98_Array_Destructing.js
+// 12_chapters_Arrays/98_Array_Destructing.js
 let [first, second, third] = [10, 20, 30];
 console.log(first, second, third);   // 10 20 30
 
-// 12_chapter_Arrays/99.js
+// 12_chapters_Arrays/99.js
 let [a, b, ...rest] = [10, 20, 30, 40, 50];
 console.log(a);          // 10
 console.log(b);          // 20
@@ -3295,7 +3295,7 @@ flowchart LR
 ```
 
 ```js
-// 12_chapter_Arrays/100_Swap.js (plus the old way and an array swap)
+// 12_chapters_Arrays/100_Swap.js (plus the old way and an array swap)
 let p = 1, q = 2;
 [p, q] = [q, p];
 console.log(p, q);   // 2 1
@@ -3903,7 +3903,7 @@ sequenceDiagram
 ```
 
 ```js
-// 15_chapter_Function_closure/128_Closure.js (plus a counter example)
+// 15_chapter_Functions_Closure/128_Closure.js (plus a counter example)
 function startBrowser() {
     let name = "edge";
 
@@ -3958,7 +3958,7 @@ flowchart LR
 | `String([1, 2])` | `"1,2"` |
 
 ```js
-// 16_chapter_JS_String/129_String.js (with console.log added)
+// 16_chapter_String/129_String.js (with console.log added)
 let url = "https://app.vwo.com";
 let status = 'pass';
 let message = `Test completed in ${320}ms`;
@@ -4012,7 +4012,7 @@ flowchart LR
 | `str.charCodeAt(0)` | `72` |
 
 ```js
-// 16_chapter_JS_String/130_String_Fn.js (with console.log added)
+// 16_chapter_String/130_String_Fn.js (with console.log added)
 let str = "Hello, World!";
 console.log(str.length);          // 13 (counts from 1)
 console.log(str[0]);              // H  (indexes start at 0)
@@ -4058,7 +4058,7 @@ flowchart TD
 | `url.indexOf("nothere")` | `-1` |
 
 ```js
-// 16_chapter_JS_String/131_String_Search.js (with console.log added)
+// 16_chapter_String/131_String_Search.js (with console.log added)
 let url = "https://staging.vwo.com/api/login?retry=true";
 
 console.log(url.includes("staging"));       // true
@@ -4101,7 +4101,7 @@ flowchart LR
 ```
 
 ```js
-// 17_chapter_JS_Objects/132_Objects.js (plus two extra lookups)
+// 17_Objects_JS/132_Objects.js (plus two extra lookups)
 let a = { status: "pass" };
 console.log(a.status);        // pass  (dot)
 console.log(a["status"]);     // pass  (bracket)
@@ -4125,7 +4125,7 @@ console.log(a.key);           // undefined  (dot looks for a key named "key")
 **Q&A: why use this?**
 - **Q: When do I reach for it?** A: Every time you assign or pass an object: assume both names share it unless you made a copy (lesson 139).
 - **Q: What does it replace?** A: Nothing new if you know Java: primitives are copied by value, objects are shared by reference.
-- **Q: What's the gotcha?** A: `const` does not protect you: `const b = a; b.status = "fail"` still changes `a`. And two objects that look the same are not equal: `{ status: "pass" } === { status: "pass" }` is `false`, because `===` compares references, not contents. There is a picture-by-picture ELI5 page for this in [00_Learning/object_reference_copy_eli5.html](00_Learning/object_reference_copy_eli5.html) (open it locally in a browser).
+- **Q: What's the gotcha?** A: `const` does not protect you: `const b = a; b.status = "fail"` still changes `a`. And two objects that look the same are not equal: `{ status: "pass" } === { status: "pass" }` is `false`, because `===` compares references, not contents. There is a picture-by-picture ELI5 page for this in [00_learning/object_reference_copy_eli5.html](00_learning/object_reference_copy_eli5.html) (open it locally in a browser).
 
 ```mermaid
 flowchart LR
@@ -4140,7 +4140,7 @@ flowchart LR
 ```
 
 ```js
-// 17_chapter_JS_Objects/138_Call_By_Ref_By_Value.js
+// 17_Objects_JS/138_Call_By_Ref_By_Value.js
 // Primitives: the value is copied
 let a = 10;
 let b = a;
@@ -4154,7 +4154,7 @@ let obj2 = obj1;
 obj2.val = 99;
 console.log(obj1.val);   // 99  (changed through obj2)
 
-// 17_chapter_JS_Objects/133_Object_Copy.js (renamed to t1, t2 so this runs as one file)
+// 17_Objects_JS/133_Object_Copy.js (renamed to t1, t2 so this runs as one file)
 let t1 = { status: "pass" };
 let t2 = t1;             // copy the reference
 t2.status = "fail";
@@ -4184,7 +4184,7 @@ flowchart TD
 ```
 
 ```js
-// 17_chapter_JS_Objects/134.js (a small excerpt of the synthetic test-data fixture)
+// 17_Objects_JS/134.js (a small excerpt of the synthetic test-data fixture)
 const user = {
     fullName: "Pramod Dutta",
     address: {
@@ -4204,7 +4204,7 @@ console.log(user.skills[1]);                     // Playwright
 console.log(user.getIntroduction());             // Hi, I am Pramod Dutta, a Senior QA Architect from Bengaluru.
 console.log(user.phone?.home);                   // undefined (no error, thanks to ?.)
 
-// 17_chapter_JS_Objects/135.js
+// 17_Objects_JS/135.js
 const person = {
     name: "Pramod",
     printName() { return this.name; },
@@ -4231,7 +4231,7 @@ flowchart LR
 ```
 
 ```js
-// 17_chapter_JS_Objects/136_Normal.js
+// 17_Objects_JS/136_Normal.js
 const user = { name: "John", age: 30, email: "john@example.com" };
 
 console.log(user.name);      // John
@@ -4241,7 +4241,7 @@ user.city = "NYC";           // add a new key
 user.age = 31;               // change an existing key
 console.log(user);           // { name: 'John', age: 31, email: 'john@example.com', city: 'NYC' }
 
-// 17_chapter_JS_Objects/137_Config.js
+// 17_Objects_JS/137_Config.js
 let config = {};
 config.browser = "Chrome";
 config.timeout = 3000;
@@ -4289,7 +4289,7 @@ flowchart LR
 | `let b = structuredClone(a)` | Original safe ✅ | Original safe ✅ |
 
 ```js
-// 17_chapter_JS_Objects/139_Shallow_Copy_Deep_Copy.js
+// 17_Objects_JS/139_Shallow_Copy_Deep_Copy.js
 // 1. Call by reference: one object, two names
 let a = { status: "pass" };
 let b = a;
@@ -4339,7 +4339,7 @@ flowchart LR
 ```
 
 ```js
-// 18_chapter_MultiDimensional_Array/141_2D.js (plus two extra lookups)
+// 18_Multi_Dimensions_Array/141_2D.js (plus two extra lookups)
 let grid = [
     [10, 20, 30],
     [40, 50, 60],
@@ -4379,7 +4379,7 @@ flowchart TD
 ```
 
 ```js
-// 18_chapter_MultiDimensional_Array/142_REAL_Exmaple.js (plus a for...of version)
+// 18_Multi_Dimensions_Array/142_REAL_Exmaple.js (plus a for...of version)
 let testMatrix = [
     ["login", "pass", 200],
     ["checkout", "fail", 404],
@@ -4424,7 +4424,7 @@ flowchart LR
 ```
 
 ```js
-// 18_chapter_MultiDimensional_Array/143_array_Fn.js (plus a safer version)
+// 18_Multi_Dimensions_Array/143_array_Fn.js (plus a safer version)
 let scores = [
     [85, 90, 78],   // student 0
     [60, 45, 70],   // student 1
@@ -4466,7 +4466,7 @@ flowchart LR
 | `145_Left_Hand_Triablge_Pattern.js` | `i = n; i >= 1; i--` | `j = 1; j <= i` | `***`, `**`, `*` |
 
 ```js
-// 18_chapter_MultiDimensional_Array/144_Right_Hand_Pattern.js
+// 18_Multi_Dimensions_Array/144_Right_Hand_Pattern.js
 let n = 3;
 for (let i = 0; i < n; i++) {
     for (let j = 0; j <= i; j++) {
@@ -4478,7 +4478,7 @@ for (let i = 0; i < n; i++) {
 // **
 // ***
 
-// 18_chapter_MultiDimensional_Array/145_Left_Hand_Triablge_Pattern.js
+// 18_Multi_Dimensions_Array/145_Left_Hand_Triablge_Pattern.js
 for (let i = n; i >= 1; i--) {
     for (let j = 1; j <= i; j++) {
         process.stdout.write("*");
@@ -4517,7 +4517,7 @@ flowchart LR
 | 3 | 0 | 5 | `*****` |
 
 ```js
-// 18_chapter_MultiDimensional_Array/146_Pyamid_Pattern.js (plus a repeat() version)
+// 18_Multi_Dimensions_Array/146_Pyamid_Pattern.js (plus a repeat() version)
 let n = 3;
 
 for (let i = 1; i <= n; i++) {
@@ -4568,7 +4568,7 @@ sequenceDiagram
 ```
 
 ```js
-// 19_chapter_Callback_Function/147_Callback.js (the three ways, without the test() line that only works in Playwright)
+// 19_Callback/147_Callback.js (the three ways, without the test() line that only works in Playwright)
 function placeOrder(item, callback) {
     console.log("Order Placed", item);
     callback();
@@ -4590,7 +4590,7 @@ placeOrder("Burger", () => {
     console.log("Arrow Fn, I am also a function without a name!");
 });
 
-// 19_chapter_Callback_Function/153_Callbacl_Return.js: a callback can return a value
+// 19_Callback/153_Callbacl_Return.js: a callback can return a value
 function calculate(a, b, operation) {
     return operation(a, b);
 }
@@ -4626,14 +4626,14 @@ sequenceDiagram
 | Holds up the next line? | Yes | No |
 
 ```js
-// 19_chapter_Callback_Function/149_CB_Sync.js (with the "All done" line its comment talks about)
+// 19_Callback/149_CB_Sync.js (with the "All done" line its comment talks about)
 let testResults = ["Pass", "Fail", "Pass", "Skip"];
 testResults.forEach(function (result, index) {
     console.log("Test", index, result);
 });
 console.log("All done");    // LAST: forEach finishes all 4 items first
 
-// 19_chapter_Callback_Function/150_CB_Async.js (delay shortened from 5000 to 500 ms)
+// 19_Callback/150_CB_Async.js (delay shortened from 5000 to 500 ms)
 console.log("Test 1 : Started!");
 setTimeout(function () {
     console.log("Test 2 : Started!");   // prints LAST
@@ -4663,7 +4663,7 @@ flowchart LR
 ```
 
 ```js
-// 19_chapter_Callback_Function/151_CallBackHell.js (shortened: one helper instead of four copies)
+// 19_Callback/151_CallBackHell.js (shortened: one helper instead of four copies)
 function step(message, callback) {
     setTimeout(function () {
         console.log(message);
@@ -4711,7 +4711,7 @@ flowchart LR
 ```
 
 ```js
-// 20_chapter_Promise/155_Promise.js
+// 20_Promise/155_Promise.js
 let apiCall = new Promise(function (resolve, reject) {
     resolve({ status: 200, body: "User Data" });
 });
@@ -4728,7 +4728,7 @@ testRun.then(function (data) {      // resolve goes here
     console.log(error);             // Assertion Failed
 });
 
-// 20_chapter_Promise/156_Promise_Finally.js
+// 20_Promise/156_Promise_Finally.js
 let call2 = new Promise(function (resolve, reject) {
     reject("error");
 });
@@ -4764,7 +4764,7 @@ flowchart LR
 ```
 
 ```js
-// 20_chapter_Promise/157_Promise_Improve.js (shortened: one helper instead of four functions)
+// 20_Promise/157_Promise_Improve.js (shortened: one helper instead of four functions)
 function step(message) {
     return new Promise(function (resolve) {
         resolve(message);
@@ -4817,7 +4817,7 @@ flowchart TD
 | `Promise.race` | The first to finish | That one's result | Rejects if the first to finish rejected |
 
 ```js
-// 20_chapter_Promise/158_Promise.All.js
+// 20_Promise/158_Promise.All.js
 Promise.all([Promise.resolve("Auth Ok"), Promise.resolve("DB OK")]).then(function (results) {
     console.log("All checks:", results);    // All checks: [ 'Auth Ok', 'DB OK' ]
 });
@@ -4825,7 +4825,7 @@ Promise.all([Promise.resolve("OK"), Promise.reject("DB DOWN"), Promise.resolve("
     .then(function (r) { console.log(r); })
     .catch(function (err) { console.log("Failed:", err); });   // Failed: DB DOWN
 
-// 20_chapter_Promise/159_Promise.Settle.js
+// 20_Promise/159_Promise.Settle.js
 Promise.allSettled([Promise.resolve("Test A Passed!"), Promise.reject("Test B failed")])
     .then(function (results) {
         results.forEach(function (r, i) {
@@ -4835,7 +4835,7 @@ Promise.allSettled([Promise.resolve("Test A Passed!"), Promise.reject("Test B fa
 // Test 1: fulfilled - Test A Passed!
 // Test 2: rejected - Test B failed
 
-// 20_chapter_Promise/160_Promise.race.js (bracket fixed, and the slow server listed first)
+// 20_Promise/160_Promise.race.js (bracket fixed, and the slow server listed first)
 let slowServer = new Promise(function (resolve) {
     setTimeout(function () { resolve("Slow 500ms"); }, 500);
 });
@@ -4872,7 +4872,7 @@ flowchart LR
 | `console.log("A"); setTimeout(() => console.log("C"), 0); Promise.resolve().then(() => console.log("B")); console.log("D");` | `A`, `D`, `B`, `C` |
 
 ```js
-// 20_chapter_Promise/161_IQ.js (commented examples switched on)
+// 20_Promise/161_IQ.js (commented examples switched on)
 let p = Promise.resolve(5);
 p.then(function (val) {
     return val * 10;
@@ -4930,7 +4930,7 @@ sequenceDiagram
 ```
 
 ```js
-// 21_chapter_Async_Await/162_Async_Await.js (plus the last line, showing a missing await)
+// 21_Async_Await/162_Async_Await.js (plus the last line, showing a missing await)
 // An async function always returns a promise.
 // await reads the resolved value inside another async function.
 
@@ -4976,7 +4976,7 @@ flowchart TD
 | `async`, with `()`: `getTestResults().then(...)` | Works |
 
 ```js
-// 21_chapter_Async_Await/163_AA.js (Promise.resolve without new, and the calls switched on)
+// 21_Async_Await/163_AA.js (Promise.resolve without new, and the calls switched on)
 async function getTestResults() {
     return Promise.resolve("abc");
 }
@@ -5012,7 +5012,7 @@ testAPI();
 **Why:** This is where the whole chapter pays off: every test you write uses it.
 
 **Q&A: why use this?**
-- **Q: When do I reach for it?** A: In every Playwright test. [playwright_page_methods_await.md](00_Learning/playwright_page_methods_await.md) lists every `page` method and whether it needs `await`. Your own async helpers need it too: `let c = await getExmaple();` in `165_Playwright2.spec.ts`.
+- **Q: When do I reach for it?** A: In every Playwright test. [playwright_page_methods_await.md](00_learning/playwright_page_methods_await.md) lists every `page` method and whether it needs `await`. Your own async helpers need it too: `let c = await getExmaple();` in `165_Playwright2.spec.ts`.
 - **Q: What does it replace?** A: Selenium's blocking Java calls: `driver.get(url)` waits by itself, while in Playwright you write `await page.goto(url)`.
 - **Q: What's the gotcha?** A: `node` can't run these files, and this repo doesn't install Playwright yet (`package.json` lists only `prompt-sync`). Run `npm i -D @playwright/test` and `npx playwright install`, then `npx playwright test`. Also, `page.goto("")` in `165_Playwright2.spec.ts` fails with `Cannot navigate to invalid URL`, so give it a real URL.
 
@@ -5030,7 +5030,7 @@ sequenceDiagram
 ```
 
 ```ts
-// 21_chapter_Async_Await/164_Playwright.spec.ts (extended to show await and no await side by side)
+// 21_Async_Await/164_Playwright.spec.ts (extended to show await and no await side by side)
 import { test, expect } from '@playwright/test';
 
 test('uses await in a Playwright test', async ({ page }) => {
@@ -5074,7 +5074,7 @@ flowchart LR
 | Use when | Steps depend on each other | Calls are independent |
 
 ```js
-// 21_chapter_Async_Await/166_SEQ.executin.js and 167_Parallel_Ex.js (combined)
+// 21_Async_Await/166_SEQ.executin.js and 167_Parallel_Ex.js (combined)
 function apiCall(name) {
     return new Promise(function (resolve) {
         setTimeout(function () { resolve(name + ": 200 OK"); }, 1000);
@@ -5125,7 +5125,7 @@ flowchart TD
 ```
 
 ```js
-// 21_chapter_Async_Await/168_API_Flaky_Finder.js (its createFlakyAPIs, plus the retry loop its comment describes)
+// 21_Async_Await/168_API_Flaky_Finder.js (its createFlakyAPIs, plus the retry loop its comment describes)
 function createFlakyAPIs(successAttempt) {
     let attempt = 0;
     return function () {
@@ -5193,7 +5193,7 @@ sequenceDiagram
 | `171_IQ.js` | `A`, `B`, `D`, `C` |
 
 ```js
-// 21_chapter_Async_Await/171_IQ.js
+// 21_Async_Await/171_IQ.js
 console.log("A");
 async function test() {
     console.log("B");
@@ -5204,7 +5204,7 @@ test();
 console.log("D");
 // A, B, D, C
 
-// 21_chapter_Async_Await/170_IQ.js (first example switched on)
+// 21_Async_Await/170_IQ.js (first example switched on)
 async function riskyTest() {
     try {
         let data = await Promise.reject("Element not found");
@@ -5238,7 +5238,7 @@ flowchart LR
 ```
 
 ```js
-// 22_chapter_Export_Import/testutils.js
+// 22_Export_Import/testutils.js
 export let BASE_URL = "https://app.vwo.com";
 
 export function formatUpperCaseString(sname) {
@@ -5247,7 +5247,7 @@ export function formatUpperCaseString(sname) {
 
 let fname = "Pramod";   // not exported: stays inside this file
 
-// 22_chapter_Export_Import/172_IE.js
+// 22_Export_Import/172_IE.js
 import { BASE_URL, formatUpperCaseString } from './testutils.js';
 
 console.log(BASE_URL);                          // https://app.vwo.com
@@ -5272,7 +5272,7 @@ flowchart LR
 ```
 
 ```js
-// 22_chapter_Export_Import/173.js (with the file name fixed to testutils.js)
+// 22_Export_Import/173.js (with the file name fixed to testutils.js)
 import { BASE_URL as bul_util, formatTestName } from "./utils.js";
 import { BASE_URL as bul_testtul } from "./testutils.js";
 
@@ -5280,7 +5280,7 @@ console.log(bul_util);                  // https://api.example.com
 console.log(bul_testtul);               // https://app.vwo.com
 console.log(formatTestName("login"));   // TC_LOGIN
 
-// 22_chapter_Export_Import/utils.js (excerpt)
+// 22_Export_Import/utils.js (excerpt)
 export let BASE_URL = "https://api.example.com";
 
 export function formatTestName(name) {
@@ -5297,7 +5297,7 @@ export function formatTestName(name) {
 **Why:** It is the other half of the module system, and you will see both styles in every codebase, including Playwright's own `import { test, expect } from '@playwright/test'`.
 
 **Q&A: why use this?**
-- **Q: When do I reach for it?** A: A default for a file's one main thing (a logger, a page object class), and named exports for groups of helpers and constants. [default_vs_named_export_eli5.pdf](00_Learning/default_vs_named_export_eli5.pdf) explains it with pictures.
+- **Q: When do I reach for it?** A: A default for a file's one main thing (a logger, a page object class), and named exports for groups of helpers and constants. [default_vs_named_export_eli5.pdf](00_learning/default_vs_named_export_eli5.pdf) explains it with pictures.
 - **Q: What does it replace?** A: Nothing; the two styles work together, and one import line can take both: `import log, { logBetter } from './logs/logger.js'`.
 - **Q: What's the gotcha?** A: `import { log }` fails, because the default's function name is not a named export. Two `export default`s in one file is a `SyntaxError`. And this repo's `.gitignore` ignores every `logs/` folder, so `logs/logger.js` had to be added with `git add -f`; without it, `174_Logs.js` would break for anyone who clones the repo.
 
@@ -5314,7 +5314,7 @@ flowchart LR
 | Name on import | Anything you like | The exact name, or rename with `as` |
 
 ```js
-// 22_chapter_Export_Import/logs/logger.js (excerpt)
+// 22_Export_Import/logs/logger.js (excerpt)
 export default function log(message) {
     console.log("[LOG] " + message);
 }
@@ -5325,7 +5325,7 @@ export function logBetter(message) {
     console.log("-----------");
 }
 
-// 22_chapter_Export_Import/174_Logs.js
+// 22_Export_Import/174_Logs.js
 import log from './logs/logger.js';                        // default: no { }, any name
 import { logBetter, logBetter2 } from './logs/logger.js';  // named: { } and exact names
 
@@ -5358,7 +5358,7 @@ flowchart LR
 ```
 
 ```js
-// 23_chpater_Class_Objects/175_Class.js (plus a constructor, so the objects hold data)
+// 23_Class_Objects/175_Class.js (plus a constructor, so the objects hold data)
 class Person {
     // Attributes | Instance variables | Data members | Properties
     #name;
@@ -5391,12 +5391,12 @@ console.log(pramod === amit);   // false: two separate objects
 
 ![What npx playwright test does: it reads playwright.config.ts (testDir and projects), runs tests/example.spec.ts in chromium, firefox and webkit, and writes an HTML report; on the first run, use npx playwright install](assets/images/ch24-playwright-run.png)
 
-**Concept:** `24_chapter_Playwright/` is a complete Playwright test project. `package.json` installs `@playwright/test`, `playwright.config.ts` says where the tests live and which browsers to use, and `tests/example.spec.ts` holds two tests. `npx playwright test` runs every test in every browser project.
+**Concept:** `24_Playwright/` is a complete Playwright test project. `package.json` installs `@playwright/test`, `playwright.config.ts` says where the tests live and which browsers to use, and `tests/example.spec.ts` holds two tests. `npx playwright test` runs every test in every browser project.
 
 **Why:** This is where the JavaScript chapters turn into test automation: functions, arrow functions, `async/await` and imports all appear in these few lines.
 
 **Q&A: why use this?**
-- **Q: When do I reach for it?** A: Every Playwright project starts from this layout; it's what `npm init playwright@latest` generates. Run the commands from inside `24_chapter_Playwright/`, since it has its own `package.json`.
+- **Q: When do I reach for it?** A: Every Playwright project starts from this layout; it's what `npm init playwright@latest` generates. Run the commands from inside `24_Playwright/`, since it has its own `package.json`.
 - **Q: What does it replace?** A: The Selenium + TestNG setup from Chapter 00: no driver binaries to manage, built-in auto-waiting, and the test runner and assertions in one package.
 - **Q: What's the gotcha?** A: The config has 3 browser projects, so the 2 tests run 6 times, and each browser has to be downloaded once with `npx playwright install`. On this machine, Chromium passed but Firefox and WebKit failed with `Executable doesn't exist ... npx playwright install`. Also, the `html` reporter opens a report in your browser when a test fails; add `--reporter=line` to stay in the terminal.
 
@@ -5424,7 +5424,7 @@ flowchart LR
 | `projects` | chromium, firefox, webkit | Which browsers the tests run in |
 
 ```ts
-// 24_chapter_Playwright/tests/example.spec.ts
+// 24_Playwright/tests/example.spec.ts
 import { test, expect } from '@playwright/test';
 
 test('has title', async ({ page }) => {
@@ -5446,7 +5446,7 @@ test('get started link', async ({ page }) => {
 ```
 
 ```bash
-cd 24_chapter_Playwright
+cd 24_Playwright
 npm install                                               # installs @playwright/test
 npx playwright install                                    # downloads the browsers (first time only)
 npx playwright test                                       # 2 tests x 3 browsers = 6 runs
@@ -5477,7 +5477,7 @@ flowchart LR
 ```
 
 ```js
-// 25_chapter_constructor/176_Con.js (plus a getAPI() call)
+// 25_Class_Object_Constructor/176_Con.js (plus a getAPI() call)
 class Credentials {
     #apiKey;                      // private: declared up front
 
@@ -5495,7 +5495,7 @@ console.log(cred.user);           // admin
 console.log(cred.getAPI());       // #scret_key_1234
 // console.log(cred.#apiKey);     SyntaxError: private field outside its class
 
-// 25_chapter_constructor/187.js: a public class field, set in the constructor
+// 25_Class_Object_Constructor/187.js: a public class field, set in the constructor
 let a = 10;
 class Car {
     b;
@@ -5533,7 +5533,7 @@ sequenceDiagram
 ```
 
 ```js
-// 25_chapter_constructor/177_IQ.js
+// 25_Class_Object_Constructor/177_IQ.js
 class Car {
     constructor(assigned_name) {
         this.name = assigned_name;     // runs once per new Car
@@ -5546,7 +5546,7 @@ console.log(hyndai_i10.name);          // i10
 let mg_hector = new Car("MG Hector");
 console.log(mg_hector.name);           // MG Hector
 
-// 25_chapter_constructor/179.js (Car renamed to Bike so this runs as one file)
+// 25_Class_Object_Constructor/179.js (Car renamed to Bike so this runs as one file)
 class Bike {
     constructor() {
         console.log("Hi,Object is created");
@@ -5578,7 +5578,7 @@ flowchart LR
 ```
 
 ```js
-// 25_chapter_constructor/180_REAL_PW.js
+// 25_Class_Object_Constructor/180_REAL_PW.js
 class TestCase {
     constructor(name_given, status_given, priority_given) {
         this.name = name_given;
@@ -5592,7 +5592,7 @@ class TestCase {
 new TestCase("Login Test", "PASS", "P0").display();    // Login Test → PASS → P0
 new TestCase("Signup Test", "FAIL", "P1").display();   // Signup Test → FAIL → P1
 
-// 25_chapter_constructor/182_api.js
+// 25_Class_Object_Constructor/182_api.js
 class APIClient {
     constructor(baseURL) {
         this.baseURL = baseURL;
@@ -5636,7 +5636,7 @@ flowchart TD
 | `this` inside a method | The class | The object |
 
 ```js
-// 25_chapter_constructor/185_IQ.js (four tests, as in its commented lines)
+// 25_Class_Object_Constructor/185_IQ.js (four tests, as in its commented lines)
 class TestRunner {
     static totalTests = 0;
     static passCount = 0;
@@ -5689,7 +5689,7 @@ flowchart LR
 ```
 
 ```js
-// 26_chapter_OOPs_Encapsulation/188_Encapsulation.js
+// 26_OOPs_Encapsulation/188_Encapsulation.js
 class Person {
     // hide my variable
     #child1;
@@ -5735,7 +5735,7 @@ flowchart TD
 ```
 
 ```js
-// 26_chapter_OOPs_Encapsulation/190_Bank.ecap.js
+// 26_OOPs_Encapsulation/190_Bank.ecap.js
 class ICICI {
     #balance;
     constructor(name, balance) {
@@ -5781,7 +5781,7 @@ flowchart TD
 ```
 
 ```js
-// 26_chapter_OOPs_Encapsulation/191_IQ.Encap.js
+// 26_OOPs_Encapsulation/191_IQ.Encap.js
 class TestCase {
     #status = "not run";              // private, one per object
     static #count = 0;                // private, one per class
@@ -5822,7 +5822,7 @@ flowchart LR
 ```
 
 ```js
-// 26_chapter_OOPs_Encapsulation/193.iQ.js
+// 26_OOPs_Encapsulation/193.iQ.js
 class Environment {
     constructor(name = "staging", port = 3000) {
         this.name = name;
@@ -5835,7 +5835,7 @@ class Environment {
 console.log(new Environment().getURL());                    // http://staging:3000
 console.log(new Environment("production", 8080).getURL());  // http://production:8080
 
-// 26_chapter_OOPs_Encapsulation/192_IQ.js
+// 26_OOPs_Encapsulation/192_IQ.js
 class Bug {
     constructor(title, severity) {
         this.title = title;
@@ -5874,7 +5874,7 @@ flowchart TD
 ```
 
 ```js
-// 27_chapter_OOPs_Inheritance/01_Single_Inheritance/195_SI.js
+// 27_OOPs_Inheritance/01_Single_Inheritance/195_SI.js
 class Father {
     eat() {
         console.log("Hi eating");
@@ -5922,7 +5922,7 @@ sequenceDiagram
 ```
 
 ```js
-// 27_chapter_OOPs_Inheritance/01_Single_Inheritance/199.js (plus the calls, so it prints)
+// 27_OOPs_Inheritance/01_Single_Inheritance/199.js (plus the calls, so it prints)
 class BaseTest {
     constructor() {
         console.log("Parent!");
@@ -5978,7 +5978,7 @@ flowchart LR
 | `202_IQ.js` | `Report.generate(data)` | HTML, JSON and text report |
 
 ```js
-// 27_chapter_OOPs_Inheritance/01_Single_Inheritance/200_IQ.js (messages shortened)
+// 27_OOPs_Inheritance/01_Single_Inheritance/200_IQ.js (messages shortened)
 class TestCase {
     execute() {
         console.log("Running generic test");
@@ -6025,7 +6025,7 @@ flowchart TD
 ```
 
 ```js
-// 27_chapter_OOPs_Inheritance/02_MultiLevel_Inheritance/203_MI.js
+// 27_OOPs_Inheritance/02_MultiLevel_Inheritance/203_MI.js
 class BasePage {
     constructor(name) { this.name = name; }
     open() { console.log("[OPEN] " + this.name); }
@@ -6065,7 +6065,7 @@ flowchart LR
 ```
 
 ```js
-// 27_chapter_OOPs_Inheritance/03_Multiple_Inheritance/205_Mixin_MI.js (shortened)
+// 27_OOPs_Inheritance/03_Multiple_Inheritance/205_Mixin_MI.js (shortened)
 // class Son extends F1, F2 {}   SyntaxError: Unexpected token ','
 const LoggerMixin = Base => class extends Base {
     log(msg) { console.log("[Log] " + msg); }
@@ -6113,7 +6113,7 @@ flowchart TD
 ```
 
 ```js
-// 27_chapter_OOPs_Inheritance/04_Hierarchial_Inheritance/206_HI.js (with a method added)
+// 27_OOPs_Inheritance/04_Hierarchial_Inheritance/206_HI.js (with a method added)
 class Father {
     eat() { console.log("eating"); }
 }
@@ -6157,7 +6157,7 @@ flowchart LR
 ```
 
 ```js
-// 28_chapter_OOPs_Polymorphism/Run_Time/207_RTP.js
+// 28_OOPs_Polymorphism/Run_Time/207_RTP.js
 class BaseTest {
     setup() { console.log("Base: open browser"); }
 }
@@ -6201,7 +6201,7 @@ flowchart LR
 ```
 
 ```js
-// 29_chapter_InterviewQuestions/211.js
+// 29_IQ/211.js
 class Counter {
     constructor() { this.count = 0; }
     increment() {
@@ -6229,7 +6229,7 @@ new Counter().increment().increment().increment().display();   // Count: 3
 **Q&A: why use this?**
 - **Q: When do I reach for it?** A: For any project bigger than a script: test suites, page objects, shared helpers.
 - **Q: What does it replace?** A: Finding out at runtime that a value was the wrong type.
-- **Q: What's the gotcha?** A: Types are erased: nothing is checked while the code runs. Node 22 can run `.ts` files directly (`node 31_chapter_Typescript/214.ts`), but that only strips the types without checking them. And with the root `tsconfig.json`, `tsc --noEmit -p .` also checks the Chapter 21 and 24 Playwright files and reports `TS1295` errors for their `import` lines.
+- **Q: What's the gotcha?** A: Types are erased: nothing is checked while the code runs. Node 22 can run `.ts` files directly (`node 31_Typescript/214.ts`), but that only strips the types without checking them. And with the root `tsconfig.json`, `tsc --noEmit -p .` also checks the Chapter 21 and 24 Playwright files and reports `TS1295` errors for their `import` lines.
 
 ![TypeScript: checked, then erased. 213.ts (let testName: string = "Pramod";) goes through tsc 213.ts, which type checks and removes the types, giving 213.js (let testName = "Pramod";), and node 213.js runs it as plain JavaScript; let x: number = "a" fails with TS2322; types exist only before the code runs](assets/images/ch30-ts-flow.png)
 
@@ -6247,13 +6247,13 @@ flowchart LR
 | `tsc --init` | Creates `tsconfig.json` |
 | `tsc 213.ts` | Checks `213.ts` and writes `213.js` |
 | `tsc --noEmit -p .` | Checks the whole project, writes nothing |
-| `node 31_chapter_Typescript/214.ts` | Runs a `.ts` file on Node 22 (types stripped, not checked) |
+| `node 31_Typescript/214.ts` | Runs a `.ts` file on Node 22 (types stripped, not checked) |
 
 ```ts
-// 30_chapter_Typescript_File_Execution/213.ts
+// 30_Typescript/213.ts
 let testName: string = "Pramod";
 
-// tsc 213.ts writes 30_chapter_Typescript_File_Execution/213.js:
+// tsc 213.ts writes 30_Typescript/213.js:
 // "use strict";
 // let testName = "Pramod";
 ```
@@ -6271,7 +6271,7 @@ let testName: string = "Pramod";
 **Q&A: why use this?**
 - **Q: When do I reach for it?** A: On function parameters and data from outside; for simple `let x = 5` TypeScript infers `number` by itself.
 - **Q: What does it replace?** A: Comments like `// must be a number` that nothing enforces.
-- **Q: What's the gotcha?** A: There is no `float` or `int`, only `number` (`let pi: float` is an error). Prefer `unknown` over `any` ([any vs unknown](00_Learning/any_vs_unknown_typescript.md)). A top-level `let name` compiled on its own clashes with the browser's global `name` (`TS2451`); the root `tsconfig.json` avoids that with `moduleDetection: force`.
+- **Q: What's the gotcha?** A: There is no `float` or `int`, only `number` (`let pi: float` is an error). Prefer `unknown` over `any` ([any vs unknown](00_learning/any_vs_unknown_typescript.md)). A top-level `let name` compiled on its own clashes with the browser's global `name` (`TS2451`); the root `tsconfig.json` avoids that with `moduleDetection: force`.
 
 | Type | Example |
 |:-----|:--------|
@@ -6293,7 +6293,7 @@ flowchart TD
 ```
 
 ```ts
-// 31_chapter_Typescript/215_Basic.ts (shortened)
+// 31_Typescript/215_Basic.ts (shortened)
 let name: string = "John";
 let age: number = 30;
 let pi: number = 3.14;            // no float type, just number
@@ -6327,7 +6327,7 @@ flowchart LR
 ```
 
 ```ts
-// 31_chapter_Typescript/216_Fn.ts and 217.ts (combined)
+// 31_Typescript/216_Fn.ts and 217.ts (combined)
 function greet(name: string): string {
     return `Hello, ${name}!`;
 }
@@ -6366,7 +6366,7 @@ flowchart LR
 ```
 
 ```ts
-// 31_chapter_Typescript/217.ts and 218.ts (combined)
+// 31_Typescript/217.ts and 218.ts (combined)
 function sayHello(msg: string): void {
     console.log(msg);
 }
@@ -6867,16 +6867,16 @@ test.loan1();      // Loan Given already!
 
 ## Learning Notes
 
-Short explainers kept in [00_Learning/](00_Learning/), written while working through the lessons.
+Short explainers kept in [00_learning/](00_learning/), written while working through the lessons.
 
 | Note | What it explains |
 |:-----|:-----------------|
-| [default_vs_named_export_eli5.pdf](00_Learning/default_vs_named_export_eli5.pdf) | Default vs named exports explained like you are 5, with pictures (2 pages). [Default vs Named Exports.pdf](<00_Learning/Default vs Named Exports.pdf>) is the same explainer saved from the browser in landscape. |
-| [chatAt_vs_At_string.md](00_Learning/chatAt_vs_At_string.md) | `charAt(i)` vs `at(i)` on strings: negative indexes, out-of-range results, with comparison tables |
-| [playwright_page_methods_await.md](00_Learning/playwright_page_methods_await.md) | Every method and property on Playwright's `page` (118 members, v1.65.0): what it returns and whether it needs `await` |
-| [any_vs_unknown_typescript.md](00_Learning/any_vs_unknown_typescript.md) | `any` vs `unknown` in TypeScript: what each allows, the real compiler errors, and which to use |
-| [rarely_needed_string_methods.md](00_Learning/rarely_needed_string_methods.md) | `isWellFormed`, `toWellFormed`, `normalize`, `valueOf`, and the legacy HTML wrappers you should never use |
-| [object_reference_copy_eli5.html](00_Learning/object_reference_copy_eli5.html) | Why `let b = a` changes `a`, explained like you are 5 with step-by-step diagrams. GitHub shows HTML as source, so download it or open it locally in a browser. |
+| [default_vs_named_export_eli5.pdf](00_learning/default_vs_named_export_eli5.pdf) | Default vs named exports explained like you are 5, with pictures (2 pages). [Default vs Named Exports.pdf](00_learning/Default%20vs%20Named%20Exports.pdf) is the same explainer saved from the browser in landscape. |
+| [chatAt_vs_At_string.md](00_learning/chatAt_vs_At_string.md) | `charAt(i)` vs `at(i)` on strings: negative indexes, out-of-range results, with comparison tables |
+| [playwright_page_methods_await.md](00_learning/playwright_page_methods_await.md) | Every method and property on Playwright's `page` (118 members, v1.65.0): what it returns and whether it needs `await` |
+| [any_vs_unknown_typescript.md](00_learning/any_vs_unknown_typescript.md) | `any` vs `unknown` in TypeScript: what each allows, the real compiler errors, and which to use |
+| [rarely_needed_string_methods.md](00_learning/rarely_needed_string_methods.md) | `isWellFormed`, `toWellFormed`, `normalize`, `valueOf`, and the legacy HTML wrappers you should never use |
+| [object_reference_copy_eli5.html](00_learning/object_reference_copy_eli5.html) | Why `let b = a` changes `a`, explained like you are 5 with step-by-step diagrams. GitHub shows HTML as source, so download it or open it locally in a browser. |
 
 ---
 
